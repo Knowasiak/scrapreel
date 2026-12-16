@@ -1,0 +1,40 @@
+{
+  "voice": "audio/voice.wav",
+  "music": {"file": "music/1812.opus", "start": 550.32, "finale": 681.02, "hits": [1.94, 4.43]},
+  "footage": {
+    "mouth":  {"item": "6151_Human_Voice_The_01_15_58_16", "start": 211.5, "seconds": 20, "size": "640:480"},
+    "singer": {"item": "6151_Human_Voice_The_01_15_58_16", "start": 489.8, "seconds": 2.9, "size": "640:480"},
+    "choir":  {"item": "6151_Human_Voice_The_01_15_58_16", "start": 516, "seconds": 20, "size": "640:480"},
+    "parade": {"item": "NewOrlea1941", "file": "NewOrlea1941.mpeg", "start": 30, "seconds": 30, "size": "640:480"},
+    "crowd":  {"item": "NewOrlea1941", "file": "NewOrlea1941.mpeg", "start": 395, "seconds": 40, "size": "640:480"},
+    "steel":  {"item": "MasterHa1936_2", "file": "MasterHa1936_2.mpeg", "start": 60, "seconds": 30, "size": "640:480"},
+    "gears":  {"item": "MasterHa1936", "file": "MasterHa1936.mpeg", "start": 190, "seconds": 40, "size": "640:480"},
+    "hands":  {"item": "Hands1944", "file": "Hands1944.mpeg", "start": 110, "seconds": 18, "size": "640:480"},
+    "piano":  {"item": "Hands1944", "file": "Hands1944.mpeg", "start": 2, "seconds": 10, "size": "640:480"},
+    "dancer": {"item": "annabelle-dances-and-dances-serpentine-and-butterfly-dances-1894-1897", "file": "Annabelle Dances and Dances - Serpentine and Butterfly Dances (1894-1897).mp4", "start": 205, "seconds": 28, "size": "640:480"},
+    "gold":   {"item": "annabelle-dances-and-dances-serpentine-and-butterfly-dances-1894-1897", "file": "Annabelle Dances and Dances - Serpentine and Butterfly Dances (1894-1897).mp4", "start": 262, "seconds": 30, "size": "640:480"},
+    "sparks": {"item": "Designfo1956", "file": "Designfo1956.mpeg", "start": 410.6, "seconds": 3, "size": "640:480"},
+    "iris":   {"item": "HowtheEy1941", "file": "HowtheEy1941.mpeg", "start": 571, "seconds": 20, "size": "640:480"},
+    "eye":    {"item": "HowtheEy1941", "file": "HowtheEy1941.mpeg", "start": 36.5, "seconds": 4, "size": "640:480"},
+    "eyes":   {"item": "HowtheEy1941", "file": "HowtheEy1941.mpeg", "start": 669, "seconds": 8, "size": "640:480"}
+  },
+  "beats": [
+    {"say": "We interrupt your scroll.", "fx": "stutter", "scene": "face", "lines": ["WE", "INTERRUPT", "your SCROLL"], "hold": 0.3,
+      "clips": [{"clip": "mouth", "at": 0.5, "speed": 7}, "parade"]},
+    {"say": "This film is made of scraps.", "fx": "wide", "scene": "medallion", "clips": ["steel", "gears", "hands", "piano", "parade"]},
+    {"say": "Old reels. Old prints. Free to use.", "fx": "wide", "scene": "hands", "lines": ["OLD REELS.", "OLD PRINTS.", "FREE to use."], "size": 190,
+      "clips": [{"clip": "steel", "palette": "fire"}, "dancer", {"clip": "piano", "palette": "royal"}, "parade", {"clip": "hands", "palette": "jade"}, "gold"]},
+    {"say": "It speeds you up.", "fx": "speed", "scene": "rush"},
+    {"say": "It slows you down.", "fx": "slow", "scene": "melt", "clips": [{"clip": "dancer", "at": 10}]},
+    {"say": "It chops you up.", "fx": "chop", "scene": "slices", "clips": [{"clip": "singer", "palette": "fire", "cx": 0.42}, "iris", "eyes", "parade"]},
+    {"say": "It buries you.", "fx": "bury", "scene": "pile", "clips": [{"clip": "singer", "palette": "candy", "cx": 0.42}]},
+    {"say": "And then it cuts you off.", "fx": "cut", "scene": "signal", "hold": 0.85, "lines": ["AND then", "it CUTS", "you OFF"],
+      "clips": [{"clip": "singer", "cx": 0.4}, "mouth", "eyes", "iris"]},
+    {"say": "There you are.", "fx": "clean", "scene": "reveal", "hold": 0.35, "floor": 0.9, "clips": [{"clip": "eye", "cx": 0.55}]},
+    {"say": "Write one line.", "fx": "wide", "scene": "doors", "rise": true, "lines": ["WRITE", "ONE", "LINE"], "hold": 0.2, "clips": [{"clip": "pictures/ceiling_wide.jpg"}]},
+    {"say": "And turn it all the way up.", "fx": "choir", "scene": "dial", "lines": ["and TURN it", "ALL THE WAY", "UP"], "clips": ["gears"]},
+    {"scene": "altar", "finale": true, "seconds": 7.0, "hits": [1.94, 4.43], "beat": 0.31, "title": "Scrapreel", "tagline": "Old films in.|New film out.",
+      "clips": [{"clip": "mouth", "palette": "fire"}, "dancer", "gold", {"clip": "choir", "palette": "acid"}, {"clip": "choir", "palette": "candy", "at": 5}, {"clip": "choir", "palette": "royal", "at": 8}, {"clip": "choir", "palette": "jade", "at": 11}, "parade", "sparks", "crowd"]},
+    {"say": "Now, back to your scroll.", "fx": "loop", "scene": "outro"}
+  ]
+}

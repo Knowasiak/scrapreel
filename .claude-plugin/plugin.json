@@ -1,0 +1,10 @@
+{
+  "name": "scrapreel",
+  "description": "Make fast, maximalist vertical videos from public-domain archive footage and one voiceover whose glitches act out the words.",
+  "version": "1.0.0",
+  "author": { "name": "Knowasiak", "url": "https://github.com/Knowasiak" },
+  "homepage": "https://github.com/Knowasiak/scrapreel",
+  "repository": "https://github.com/Knowasiak/scrapreel",
+  "license": "MIT",
+  "keywords": ["video", "reels", "tiktok", "youtube-shorts", "collage", "glitch", "archive-footage", "public-domain", "voiceover", "captions"]
+}

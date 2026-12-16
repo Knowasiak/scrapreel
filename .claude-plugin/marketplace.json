@@ -1,0 +1,7 @@
+{
+  "name": "scrapreel",
+  "owner": { "name": "Knowasiak", "url": "https://github.com/Knowasiak" },
+  "plugins": [
+    { "name": "scrapreel", "source": "./", "description": "Make fast, maximalist vertical videos from public-domain archive footage and one voiceover whose glitches act out the words.", "version": "1.0.0" }
+  ]
+}

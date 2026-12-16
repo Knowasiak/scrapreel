@@ -1,0 +1,17 @@
+# Scrapreel
+
+> Scrapreel is a free, open-source (MIT) agent skill for Claude Code and other coding agents. It makes 20 to 35 second vertical videos for Instagram Reels, TikTok and YouTube Shorts from public-domain archive footage, museum cut-outs and one voiceover whose glitch effects act out the words. It runs locally with Python and ffmpeg and does not use a video-generation API.
+
+Install: `npx skills add Knowasiak/scrapreel`
+
+Good for: launch videos, promos, ads, hooks, teasers, music-synced collage films, glitch voiceovers.
+Not for: talking-head editing, screen recordings, long videos, photorealistic AI video.
+
+## Docs
+- [README](https://github.com/Knowasiak/scrapreel/blob/main/README.md): what it does, install, questions and answers
+- [SKILL.md](https://github.com/Knowasiak/scrapreel/blob/main/skills/scrapreel/SKILL.md): the ten steps an agent follows
+- [Script and voice](https://github.com/Knowasiak/scrapreel/blob/main/skills/scrapreel/references/script-and-voice.md): script shape and the eleven voice effects
+- [film.json](https://github.com/Knowasiak/scrapreel/blob/main/skills/scrapreel/references/film-json.md): every setting
+- [Scenes](https://github.com/Knowasiak/scrapreel/blob/main/skills/scrapreel/references/scenes.md): the sixteen scenes and how to write your own
+- [Footage and rights](https://github.com/Knowasiak/scrapreel/blob/main/skills/scrapreel/references/footage-and-rights.md): where to find public-domain film and how to check it
+- [Process](https://github.com/Knowasiak/scrapreel/blob/main/docs/process.md): how the first film was made, step by step
