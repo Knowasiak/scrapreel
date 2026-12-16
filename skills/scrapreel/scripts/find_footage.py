@@ -60,8 +60,8 @@ def grab(job):
         if not f:                                           # best file that is still quick to seek in
             fs = [x for x in meta(c['item'])[1] if x['mb'] < 900 and not x['name'].lower().endswith('.ogv')]
             f = max(fs, key=lambda x: (min(x['h'], 1080), x['mb']))['name']
-        vf = "yadif=deint=interlaced,scale=-2:'min(ih,1080)'"
-        if c.get('size'):                                   # Prelinger .mpeg files store 480x480 stretched pixels: give "size": "640:480"
+        vf = "yadif=deint=interlaced,scale='trunc(iw*sar/2)*2':ih,setsar=1,scale=-2:'min(ih,1080)'"
+        if c.get('size'):                                   # force a size if the file lies about its shape
             vf = f"yadif=deint=interlaced,scale={c['size']}"
         err = ''
         for _ in range(3):                                  # archive.org servers sometimes stall: give up after a while and ask again

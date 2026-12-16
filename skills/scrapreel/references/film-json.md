@@ -38,7 +38,7 @@ One entry per clip; the key is the name you use in `clips`.
 | `item` | archive.org identifier (the last part of the page address) |
 | `file` | file inside the item. Leave out to let the script pick the best one |
 | `start`, `seconds` | which part to download |
-| `size` | `"640:480"` for Prelinger `.mpeg` files, which store stretched pixels. Leave out for normal files |
+| `size` | force a shape, such as `"640:480"`, if people look too tall or too wide. Usually not needed |
 
 Your own videos: put them in `footage/<name>.mp4` and use the name.
 
