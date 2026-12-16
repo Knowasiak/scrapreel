@@ -10,11 +10,11 @@ An agent skill that turns public-domain archive footage and one glitching voice 
 <img src="https://img.shields.io/badge/video%20API-none-1a3cff" alt="No video API">
 </p>
 
-<p align="center"><img src="media/preview.webp" width="720" alt="Three vertical films side by side: a screaming 1921 mouth, plaster arms turning round a gilded frame, and a collage of flowers, jellyfish and confetti"></p>
+<p align="center"><a href="https://www.instagram.com/reel/DhBnLoZyAFq/"><img src="media/we-interrupt.webp" width="720" alt="We Interrupt, a vertical film for Knowasiak: a screaming 1921 mouth, a business page inside a gold frame, plaster hands, gilded doors and a collage finale"></a></p>
 
-<p align="center"><a href="https://github.com/Knowasiak/scrapreel/releases/latest/download/scrapreel-demo.mp4"><b>Watch the 27-second demo, sound on</b></a> (contains fast flashing images)</p>
+<p align="center"><a href="https://www.instagram.com/reel/DhBnLoZyAFq/"><b>Watch "We Interrupt" on Instagram, sound on</b></a> (33 seconds, contains fast flashing images)</p>
 
-The demo was made by this skill from [one settings file](examples/demo/film.json). No video model, no stock library, no editor.
+"We Interrupt" is the launch film for [Knowasiak](https://knowasiak.com), and the film this skill was built from. The feed speeds the voice up, slows it down, chops it up, buries it and cuts it off. Then it comes back clean. No video model, no stock library, no editor. [How it was made, step by step](docs/process.md).
 
 ## What it does
 
@@ -27,7 +27,7 @@ When the voice says **"it slows you down"**, the tape runs down, the picture mel
 - **Finds its own material:** searches the Internet Archive, Wikimedia Commons and Openverse, shows the licence, and keeps the credits.
 - **Runs on your computer** with Python and ffmpeg. The voice model is local too.
 
-<p align="center"><img src="media/scenes.jpg" width="900" alt="Twelve scenes from the demo film: face, medallion, hands, rush, melt, slices, pile, signal, reveal, doors, dial and altar"></p>
+<p align="center"><img src="media/scenes.jpg" width="900" alt="Twelve scenes from the 27-second demo: face, medallion, hands, rush, melt, slices, pile, signal, reveal, doors, dial and altar"></p>
 
 ## Install
 
@@ -62,6 +62,10 @@ You get the script first, then a sheet of stills, then the film.
 
 ## Make the demo yourself
 
+<p align="center"><img src="media/preview.webp" width="560" alt="The Scrapreel demo film: a screaming mouth, turning plaster arms and a collage finale"></p>
+
+This 27-second demo comes from [one settings file](examples/demo/film.json), so you can rebuild it and then change the words. [Watch it with sound](https://github.com/Knowasiak/scrapreel/releases/latest/download/scrapreel-demo.mp4) (contains fast flashing images).
+
 ```bash
 git clone https://github.com/Knowasiak/scrapreel && cd scrapreel
 S=$PWD/skills/scrapreel/scripts
@@ -95,6 +99,9 @@ The render took 83 seconds on a 12-core MacBook. Change the words in `film.json`
 The long version, with every tool, number and mistake, is in [docs/process.md](docs/process.md).
 
 ## Questions
+
+**What can it make? Is there a real example?**
+Launch films, promos, hooks and teasers. The main example is ["We Interrupt"](https://www.instagram.com/reel/DhBnLoZyAFq/), a 33-second launch film for Knowasiak.
 
 **What is Scrapreel?**
 A free, open-source agent skill that makes short vertical videos from public-domain archive footage, cut-out pictures and a glitching voiceover. You describe the film, and an AI coding agent such as Claude Code runs the steps.
@@ -140,6 +147,6 @@ If Scrapreel saves you an evening, a star helps other people find it.
 
 ## Credits
 
-Footage in the demo: *The Human Voice* (Bray Studios, 1921), *Master Hands* (1936), *How the Eye Functions* (1941), *New Orleans Carnival Week* (1941), *Hands* (US Army, 1944), *Design for Dreaming* (1956) and the hand-coloured serpentine dances of the 1890s, all from the [Internet Archive](https://archive.org/details/prelinger). Music: Tchaikovsky, *1812 Overture*, United States Marine Band. Pictures: see [CREDITS.md](skills/scrapreel/assets/cutouts/CREDITS.md). Typefaces: Gasoek One and Shrikhand (SIL Open Font License). Voice: [Kokoro](https://github.com/thewh1teagle/kokoro-onnx). Word timing: [faster-whisper](https://github.com/SYSTRAN/faster-whisper).
+Footage in the demo: *The Human Voice* (Bray Studios, 1921), *Master Hands* (1936), *How the Eye Functions* (1941), *New Orleans Carnival Week* (1941), *Hands* (US Army, 1944), *Design for Dreaming* (1956) and the hand-coloured serpentine dances of the 1890s, all from the [Internet Archive](https://archive.org/details/prelinger). "We Interrupt" also uses the Apollo 11 launch (NASA, 1969) and *Times Square in 1945 and 1969*. Music: Tchaikovsky, *1812 Overture*, United States Marine Band. Pictures: see [CREDITS.md](skills/scrapreel/assets/cutouts/CREDITS.md). Typefaces: Gasoek One and Shrikhand (SIL Open Font License). Voice: [Kokoro](https://github.com/thewh1teagle/kokoro-onnx). Word timing: [faster-whisper](https://github.com/SYSTRAN/faster-whisper).
 
 Code: [MIT](LICENSE). Bundled cut-outs: CC0.

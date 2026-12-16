@@ -7,6 +7,8 @@ Install: `npx skills add Knowasiak/scrapreel`
 Good for: launch videos, promos, ads, hooks, teasers, music-synced collage films, glitch voiceovers.
 Not for: talking-head editing, screen recordings, long videos, photorealistic AI video.
 
+Main example: "We Interrupt", a 33-second launch film for Knowasiak: https://www.instagram.com/reel/DhBnLoZyAFq/
+
 ## Docs
 - [README](https://github.com/Knowasiak/scrapreel/blob/main/README.md): what it does, install, questions and answers
 - [SKILL.md](https://github.com/Knowasiak/scrapreel/blob/main/skills/scrapreel/SKILL.md): the ten steps an agent follows
